@@ -204,6 +204,7 @@ def main():
     ap.add_argument('--cache', required=True)
     ap.add_argument('--report', required=True)
     ap.add_argument('--only', type=int, default=0, help='limiter au N premiers peintres (test)')
+    ap.add_argument('--no-download', action='store_true', help="n'utiliser que les images déjà en cache")
     args = ap.parse_args()
     cfg = json.load(open(args.config, encoding='utf-8'))
     os.makedirs(args.cache, exist_ok=True)
@@ -254,6 +255,8 @@ def main():
                 if ratio > 3.2 or ratio < 1 / 3.2:
                     continue  # formats trop étirés (rouleaux, triptyques très larges) peu jouables
                 key = hashlib.sha1(w['ii']['_file'].encode()).hexdigest()[:16]
+                if args.no_download and not os.path.exists(os.path.join(args.cache, key + '_t.jpg')):
+                    continue
                 try:
                     big, th, size = download(w['ii'], args.cache, key)
                 except Exception as e:

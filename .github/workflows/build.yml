@@ -30,7 +30,7 @@ jobs:
       - name: Fetch artworks
         run: |
           mkdir -p out
-          python tools/fetch_art.py --config tools/artists.json --www app/src/main/assets/www --cache cache --report out 2>&1 | tee out/fetch.log
+          python tools/fetch_art.py --config tools/artists.json --www app/src/main/assets/www --cache cache --report out --no-download 2>&1 | tee out/fetch.log
 
       - name: Save image cache
         if: always()
