@@ -1,0 +1,22 @@
+name: ping
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ping.yml']
+permissions:
+  contents: write
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check network and SDK
+        run: |
+          mkdir out
+          { echo "ANDROID_HOME=$ANDROID_HOME"; ls $ANDROID_HOME/platforms $ANDROID_HOME/build-tools;
+            curl -s -o /dev/null -w 'wikidata %{http_code}\n' -A 'PuzzleArtBuild/1.0' 'https://query.wikidata.org/sparql?query=ASK%7B%7D&format=json';
+            curl -s -o /dev/null -w 'commons %{http_code}\n' -A 'PuzzleArtBuild/1.0' https://commons.wikimedia.org/w/api.php;
+            java -version 2>&1; } > out/ping.txt
+      - name: Push result
+        run: |
+          cd out && git init -q -b output && git add . && git -c user.name=bot -c user.email=bot@local commit -qm ping
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" output
