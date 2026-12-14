@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.cellularval.puzzleart'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.cellularval.puzzleart'
+        minSdk 24
+        targetSdk 35
+        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName "1.0.${System.getenv('VERSION_CODE') ?: '0'}"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('puzzleart.keystore')
+            storePassword 'puzzleart'
+            keyAlias 'puzzleart'
+            keyPassword 'puzzleart'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    androidResources {
+        noCompress += ['jpg', 'js']
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -1,0 +1,8 @@
+build/
+app/build/
+.gradle/
+cache/
+out/
+local.properties
+app/src/main/assets/www/catalog.js
+app/src/main/assets/www/art/

@@ -1,0 +1,1384 @@
+{
+ "max_works": 10,
+ "min_long_side": 2000,
+ "exclude_nudes": true,
+ "artists": [
+  {
+   "rank": 1,
+   "fr": "Léonard de Vinci",
+   "en": "Leonardo da Vinci",
+   "born": 1452,
+   "approx": false,
+   "years": "1452–1519",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 2,
+   "fr": "Vincent van Gogh",
+   "en": "Vincent van Gogh",
+   "born": 1853,
+   "approx": false,
+   "years": "1853–1890",
+   "nat": {
+    "fr": "Néerlandais",
+    "en": "Dutch"
+   },
+   "mov": {
+    "fr": "Postimpressionnisme",
+    "en": "Post-Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 4,
+   "fr": "Michel-Ange",
+   "en": "Michelangelo",
+   "born": 1475,
+   "approx": false,
+   "years": "1475–1564",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 5,
+   "fr": "Rembrandt",
+   "en": "Rembrandt",
+   "born": 1606,
+   "approx": false,
+   "years": "1606–1669",
+   "nat": {
+    "fr": "Néerlandais",
+    "en": "Dutch"
+   },
+   "mov": {
+    "fr": "Baroque",
+    "en": "Baroque"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 6,
+   "fr": "Claude Monet",
+   "en": "Claude Monet",
+   "born": 1840,
+   "approx": false,
+   "years": "1840–1926",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 7,
+   "fr": "Raphaël",
+   "en": "Raphael",
+   "born": 1483,
+   "approx": false,
+   "years": "1483–1520",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 8,
+   "fr": "Johannes Vermeer",
+   "en": "Johannes Vermeer",
+   "born": 1632,
+   "approx": false,
+   "years": "1632–1675",
+   "nat": {
+    "fr": "Néerlandais",
+    "en": "Dutch"
+   },
+   "mov": {
+    "fr": "Baroque",
+    "en": "Baroque"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 10,
+   "fr": "Frida Kahlo",
+   "en": "Frida Kahlo",
+   "born": 1907,
+   "approx": false,
+   "years": "1907–1954",
+   "nat": {
+    "fr": "Mexicaine",
+    "en": "Mexican"
+   },
+   "mov": {
+    "fr": "Surréalisme / art populaire",
+    "en": "Surrealism / folk art"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 11,
+   "fr": "Le Caravage",
+   "en": "Caravaggio",
+   "born": 1571,
+   "approx": false,
+   "years": "1571–1610",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Baroque",
+    "en": "Baroque"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 12,
+   "fr": "Sandro Botticelli",
+   "en": "Sandro Botticelli",
+   "born": 1445,
+   "approx": true,
+   "years": "1445–1510",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 13,
+   "fr": "Gustav Klimt",
+   "en": "Gustav Klimt",
+   "born": 1862,
+   "approx": false,
+   "years": "1862–1918",
+   "nat": {
+    "fr": "Autrichien",
+    "en": "Austrian"
+   },
+   "mov": {
+    "fr": "Sécession viennoise",
+    "en": "Vienna Secession"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 14,
+   "fr": "Henri Matisse",
+   "en": "Henri Matisse",
+   "born": 1869,
+   "approx": false,
+   "years": "1869–1954",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Fauvisme",
+    "en": "Fauvism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 15,
+   "fr": "Paul Cézanne",
+   "en": "Paul Cézanne",
+   "born": 1839,
+   "approx": false,
+   "years": "1839–1906",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Postimpressionnisme",
+    "en": "Post-Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 16,
+   "fr": "Edvard Munch",
+   "en": "Edvard Munch",
+   "born": 1863,
+   "approx": false,
+   "years": "1863–1944",
+   "nat": {
+    "fr": "Norvégien",
+    "en": "Norwegian"
+   },
+   "mov": {
+    "fr": "Expressionnisme",
+    "en": "Expressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 17,
+   "fr": "Pierre-Auguste Renoir",
+   "en": "Pierre-Auguste Renoir",
+   "born": 1841,
+   "approx": false,
+   "years": "1841–1919",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 18,
+   "fr": "Francisco de Goya",
+   "en": "Francisco Goya",
+   "born": 1746,
+   "approx": false,
+   "years": "1746–1828",
+   "nat": {
+    "fr": "Espagnol",
+    "en": "Spanish"
+   },
+   "mov": {
+    "fr": "Romantisme",
+    "en": "Romanticism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 19,
+   "fr": "Diego Velázquez",
+   "en": "Diego Velázquez",
+   "born": 1599,
+   "approx": false,
+   "years": "1599–1660",
+   "nat": {
+    "fr": "Espagnol",
+    "en": "Spanish"
+   },
+   "mov": {
+    "fr": "Baroque",
+    "en": "Baroque"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 20,
+   "fr": "Katsushika Hokusai",
+   "en": "Katsushika Hokusai",
+   "born": 1760,
+   "approx": false,
+   "years": "1760–1849",
+   "nat": {
+    "fr": "Japonais",
+    "en": "Japanese"
+   },
+   "mov": {
+    "fr": "Ukiyo-e",
+    "en": "Ukiyo-e"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 21,
+   "fr": "Wassily Kandinsky",
+   "en": "Wassily Kandinsky",
+   "born": 1866,
+   "approx": false,
+   "years": "1866–1944",
+   "nat": {
+    "fr": "Russe",
+    "en": "Russian"
+   },
+   "mov": {
+    "fr": "Abstraction",
+    "en": "Abstract art"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 22,
+   "fr": "Edgar Degas",
+   "en": "Edgar Degas",
+   "born": 1834,
+   "approx": false,
+   "years": "1834–1917",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 23,
+   "fr": "Paul Gauguin",
+   "en": "Paul Gauguin",
+   "born": 1848,
+   "approx": false,
+   "years": "1848–1903",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Synthétisme",
+    "en": "Synthetism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 24,
+   "fr": "Jan van Eyck",
+   "en": "Jan van Eyck",
+   "born": 1390,
+   "approx": true,
+   "years": "v. 1390–1441",
+   "nat": {
+    "fr": "Flamand",
+    "en": "Flemish"
+   },
+   "mov": {
+    "fr": "Primitifs flamands",
+    "en": "Early Netherlandish"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 25,
+   "fr": "Titien",
+   "en": "Titian",
+   "born": 1488,
+   "approx": true,
+   "years": "v. 1488–1576",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance vénitienne",
+    "en": "Venetian Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 29,
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "born": 1471,
+   "approx": false,
+   "years": "1471–1528",
+   "nat": {
+    "fr": "Allemand",
+    "en": "German"
+   },
+   "mov": {
+    "fr": "Renaissance nordique",
+    "en": "Northern Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 30,
+   "fr": "Pieter Bruegel l'Ancien",
+   "en": "Pieter Bruegel the Elder",
+   "born": 1525,
+   "approx": true,
+   "years": "v. 1525–1569",
+   "nat": {
+    "fr": "Flamand",
+    "en": "Flemish"
+   },
+   "mov": {
+    "fr": "Renaissance flamande",
+    "en": "Flemish Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 31,
+   "fr": "Jérôme Bosch",
+   "en": "Hieronymus Bosch",
+   "born": 1450,
+   "approx": true,
+   "years": "v. 1450–1516",
+   "nat": {
+    "fr": "Néerlandais",
+    "en": "Dutch"
+   },
+   "mov": {
+    "fr": "Primitifs flamands",
+    "en": "Early Netherlandish"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 32,
+   "fr": "Georges Seurat",
+   "en": "Georges Seurat",
+   "born": 1859,
+   "approx": false,
+   "years": "1859–1891",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Pointillisme",
+    "en": "Pointillism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 33,
+   "fr": "Édouard Manet",
+   "en": "Édouard Manet",
+   "born": 1832,
+   "approx": false,
+   "years": "1832–1883",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Réalisme / Impressionnisme",
+    "en": "Realism / Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 34,
+   "fr": "Piet Mondrian",
+   "en": "Piet Mondrian",
+   "born": 1872,
+   "approx": false,
+   "years": "1872–1944",
+   "nat": {
+    "fr": "Néerlandais",
+    "en": "Dutch"
+   },
+   "mov": {
+    "fr": "De Stijl",
+    "en": "De Stijl"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 36,
+   "fr": "Pierre Paul Rubens",
+   "en": "Peter Paul Rubens",
+   "born": 1577,
+   "approx": false,
+   "years": "1577–1640",
+   "nat": {
+    "fr": "Flamand",
+    "en": "Flemish"
+   },
+   "mov": {
+    "fr": "Baroque",
+    "en": "Baroque"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 37,
+   "fr": "William Turner",
+   "en": "J. M. W. Turner",
+   "born": 1775,
+   "approx": false,
+   "years": "1775–1851",
+   "nat": {
+    "fr": "Britannique",
+    "en": "British"
+   },
+   "mov": {
+    "fr": "Romantisme",
+    "en": "Romanticism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 38,
+   "fr": "Eugène Delacroix",
+   "en": "Eugène Delacroix",
+   "born": 1798,
+   "approx": false,
+   "years": "1798–1863",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Romantisme",
+    "en": "Romanticism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 41,
+   "fr": "Caspar David Friedrich",
+   "en": "Caspar David Friedrich",
+   "born": 1774,
+   "approx": false,
+   "years": "1774–1840",
+   "nat": {
+    "fr": "Allemand",
+    "en": "German"
+   },
+   "mov": {
+    "fr": "Romantisme",
+    "en": "Romanticism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 42,
+   "fr": "Paul Klee",
+   "en": "Paul Klee",
+   "born": 1879,
+   "approx": false,
+   "years": "1879–1940",
+   "nat": {
+    "fr": "Suisse-allemand",
+    "en": "Swiss-German"
+   },
+   "mov": {
+    "fr": "Expressionnisme / Bauhaus",
+    "en": "Expressionism / Bauhaus"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 43,
+   "fr": "Amedeo Modigliani",
+   "en": "Amedeo Modigliani",
+   "born": 1884,
+   "approx": false,
+   "years": "1884–1920",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "École de Paris",
+    "en": "School of Paris"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 44,
+   "fr": "Egon Schiele",
+   "en": "Egon Schiele",
+   "born": 1890,
+   "approx": false,
+   "years": "1890–1918",
+   "nat": {
+    "fr": "Autrichien",
+    "en": "Austrian"
+   },
+   "mov": {
+    "fr": "Expressionnisme",
+    "en": "Expressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 45,
+   "fr": "Henri de Toulouse-Lautrec",
+   "en": "Henri de Toulouse-Lautrec",
+   "born": 1864,
+   "approx": false,
+   "years": "1864–1901",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Postimpressionnisme",
+    "en": "Post-Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 46,
+   "fr": "Giotto",
+   "en": "Giotto",
+   "born": 1267,
+   "approx": true,
+   "years": "v. 1267–1337",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Pré-Renaissance",
+    "en": "Proto-Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 49,
+   "fr": "John Constable",
+   "en": "John Constable",
+   "born": 1776,
+   "approx": false,
+   "years": "1776–1837",
+   "nat": {
+    "fr": "Britannique",
+    "en": "British"
+   },
+   "mov": {
+    "fr": "Romantisme",
+    "en": "Romanticism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 51,
+   "fr": "Le Greco",
+   "en": "El Greco",
+   "born": 1541,
+   "approx": false,
+   "years": "1541–1614",
+   "nat": {
+    "fr": "Gréco-espagnol",
+    "en": "Greek-Spanish"
+   },
+   "mov": {
+    "fr": "Maniérisme",
+    "en": "Mannerism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 52,
+   "fr": "Camille Pissarro",
+   "en": "Camille Pissarro",
+   "born": 1830,
+   "approx": false,
+   "years": "1830–1903",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 53,
+   "fr": "Berthe Morisot",
+   "en": "Berthe Morisot",
+   "born": 1841,
+   "approx": false,
+   "years": "1841–1895",
+   "nat": {
+    "fr": "Française",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 54,
+   "fr": "Mary Cassatt",
+   "en": "Mary Cassatt",
+   "born": 1844,
+   "approx": false,
+   "years": "1844–1926",
+   "nat": {
+    "fr": "Américaine",
+    "en": "American"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 55,
+   "fr": "Gustave Courbet",
+   "en": "Gustave Courbet",
+   "born": 1819,
+   "approx": false,
+   "years": "1819–1877",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Réalisme",
+    "en": "Realism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 56,
+   "fr": "Jean-Auguste-Dominique Ingres",
+   "en": "Jean-Auguste-Dominique Ingres",
+   "born": 1780,
+   "approx": false,
+   "years": "1780–1867",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Néoclassicisme",
+    "en": "Neoclassicism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 57,
+   "fr": "Jacques-Louis David",
+   "en": "Jacques-Louis David",
+   "born": 1748,
+   "approx": false,
+   "years": "1748–1825",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Néoclassicisme",
+    "en": "Neoclassicism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 58,
+   "fr": "Utagawa Hiroshige",
+   "en": "Hiroshige",
+   "born": 1797,
+   "approx": false,
+   "years": "1797–1858",
+   "nat": {
+    "fr": "Japonais",
+    "en": "Japanese"
+   },
+   "mov": {
+    "fr": "Ukiyo-e",
+    "en": "Ukiyo-e"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 59,
+   "fr": "Alfred Sisley",
+   "en": "Alfred Sisley",
+   "born": 1839,
+   "approx": false,
+   "years": "1839–1899",
+   "nat": {
+    "fr": "Franco-britannique",
+    "en": "French-British"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 60,
+   "fr": "Gustave Caillebotte",
+   "en": "Gustave Caillebotte",
+   "born": 1848,
+   "approx": false,
+   "years": "1848–1894",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Impressionnisme",
+    "en": "Impressionism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 61,
+   "fr": "Henri Rousseau",
+   "en": "Henri Rousseau",
+   "born": 1844,
+   "approx": false,
+   "years": "1844–1910",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Art naïf",
+    "en": "Naïve art"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 65,
+   "fr": "Kasimir Malevitch",
+   "en": "Kazimir Malevich",
+   "born": 1879,
+   "approx": false,
+   "years": "1879–1935",
+   "nat": {
+    "fr": "Russe",
+    "en": "Russian"
+   },
+   "mov": {
+    "fr": "Suprématisme",
+    "en": "Suprematism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 66,
+   "fr": "Hans Holbein le Jeune",
+   "en": "Hans Holbein the Younger",
+   "born": 1497,
+   "approx": true,
+   "years": "v. 1497–1543",
+   "nat": {
+    "fr": "Allemand",
+    "en": "German"
+   },
+   "mov": {
+    "fr": "Renaissance nordique",
+    "en": "Northern Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 67,
+   "fr": "Le Tintoret",
+   "en": "Tintoretto",
+   "born": 1518,
+   "approx": true,
+   "years": "1518–1594",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance vénitienne",
+    "en": "Venetian Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 68,
+   "fr": "Fra Angelico",
+   "en": "Fra Angelico",
+   "born": 1395,
+   "approx": true,
+   "years": "v. 1395–1455",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 69,
+   "fr": "Piero della Francesca",
+   "en": "Piero della Francesca",
+   "born": 1415,
+   "approx": true,
+   "years": "v. 1415–1492",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 70,
+   "fr": "Andrea Mantegna",
+   "en": "Andrea Mantegna",
+   "born": 1431,
+   "approx": true,
+   "years": "v. 1431–1506",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Renaissance",
+    "en": "Renaissance"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 71,
+   "fr": "Artemisia Gentileschi",
+   "en": "Artemisia Gentileschi",
+   "born": 1593,
+   "approx": false,
+   "years": "1593–v. 1656",
+   "nat": {
+    "fr": "Italienne",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Baroque",
+    "en": "Baroque"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 72,
+   "fr": "Nicolas Poussin",
+   "en": "Nicolas Poussin",
+   "born": 1594,
+   "approx": false,
+   "years": "1594–1665",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Classicisme",
+    "en": "Classicism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 73,
+   "fr": "Antoine Watteau",
+   "en": "Antoine Watteau",
+   "born": 1684,
+   "approx": false,
+   "years": "1684–1721",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Rococo",
+    "en": "Rococo"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 74,
+   "fr": "Jean-Honoré Fragonard",
+   "en": "Jean-Honoré Fragonard",
+   "born": 1732,
+   "approx": false,
+   "years": "1732–1806",
+   "nat": {
+    "fr": "Français",
+    "en": "French"
+   },
+   "mov": {
+    "fr": "Rococo",
+    "en": "Rococo"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 75,
+   "fr": "Thomas Gainsborough",
+   "en": "Thomas Gainsborough",
+   "born": 1727,
+   "approx": false,
+   "years": "1727–1788",
+   "nat": {
+    "fr": "Britannique",
+    "en": "British"
+   },
+   "mov": {
+    "fr": "Portrait / paysage",
+    "en": "Portrait / landscape"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 76,
+   "fr": "Canaletto",
+   "en": "Canaletto",
+   "born": 1697,
+   "approx": false,
+   "years": "1697–1768",
+   "nat": {
+    "fr": "Italien",
+    "en": "Italian"
+   },
+   "mov": {
+    "fr": "Védutisme",
+    "en": "Vedute"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 77,
+   "fr": "Ilya Répine",
+   "en": "Ilya Repin",
+   "born": 1844,
+   "approx": false,
+   "years": "1844–1930",
+   "nat": {
+    "fr": "Russe",
+    "en": "Russian"
+   },
+   "mov": {
+    "fr": "Réalisme",
+    "en": "Realism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 78,
+   "fr": "Ivan Aïvazovski",
+   "en": "Ivan Aivazovsky",
+   "born": 1817,
+   "approx": false,
+   "years": "1817–1900",
+   "nat": {
+    "fr": "Russe",
+    "en": "Russian"
+   },
+   "mov": {
+    "fr": "Romantisme (marines)",
+    "en": "Romanticism (seascapes)"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 79,
+   "fr": "Alfons Mucha",
+   "en": "Alphonse Mucha",
+   "born": 1860,
+   "approx": false,
+   "years": "1860–1939",
+   "nat": {
+    "fr": "Tchèque",
+    "en": "Czech"
+   },
+   "mov": {
+    "fr": "Art nouveau",
+    "en": "Art Nouveau"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 80,
+   "fr": "John Singer Sargent",
+   "en": "John Singer Sargent",
+   "born": 1856,
+   "approx": false,
+   "years": "1856–1925",
+   "nat": {
+    "fr": "Américain",
+    "en": "American"
+   },
+   "mov": {
+    "fr": "Portrait",
+    "en": "Portraiture"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 81,
+   "fr": "James McNeill Whistler",
+   "en": "James McNeill Whistler",
+   "born": 1834,
+   "approx": false,
+   "years": "1834–1903",
+   "nat": {
+    "fr": "Américain",
+    "en": "American"
+   },
+   "mov": {
+    "fr": "Tonalisme",
+    "en": "Tonalism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 82,
+   "fr": "Dante Gabriel Rossetti",
+   "en": "Dante Gabriel Rossetti",
+   "born": 1828,
+   "approx": false,
+   "years": "1828–1882",
+   "nat": {
+    "fr": "Britannique",
+    "en": "British"
+   },
+   "mov": {
+    "fr": "Préraphaélisme",
+    "en": "Pre-Raphaelite"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 83,
+   "fr": "John William Waterhouse",
+   "en": "John William Waterhouse",
+   "born": 1849,
+   "approx": false,
+   "years": "1849–1917",
+   "nat": {
+    "fr": "Britannique",
+    "en": "British"
+   },
+   "mov": {
+    "fr": "Préraphaélisme",
+    "en": "Pre-Raphaelite"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 84,
+   "fr": "Winslow Homer",
+   "en": "Winslow Homer",
+   "born": 1836,
+   "approx": false,
+   "years": "1836–1910",
+   "nat": {
+    "fr": "Américain",
+    "en": "American"
+   },
+   "mov": {
+    "fr": "Réalisme",
+    "en": "Realism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 85,
+   "fr": "Joaquín Sorolla",
+   "en": "Joaquín Sorolla",
+   "born": 1863,
+   "approx": false,
+   "years": "1863–1923",
+   "nat": {
+    "fr": "Espagnol",
+    "en": "Spanish"
+   },
+   "mov": {
+    "fr": "Luminisme",
+    "en": "Luminism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 87,
+   "fr": "Kitagawa Utamaro",
+   "en": "Kitagawa Utamaro",
+   "born": 1753,
+   "approx": true,
+   "years": "v. 1753–1806",
+   "nat": {
+    "fr": "Japonais",
+    "en": "Japanese"
+   },
+   "mov": {
+    "fr": "Ukiyo-e",
+    "en": "Ukiyo-e"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 88,
+   "fr": "Xu Beihong",
+   "en": "Xu Beihong",
+   "born": 1895,
+   "approx": false,
+   "years": "1895–1953",
+   "nat": {
+    "fr": "Chinois",
+    "en": "Chinese"
+   },
+   "mov": {
+    "fr": "Peinture à l'encre",
+    "en": "Ink painting"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 90,
+   "fr": "Jeong Seon",
+   "en": "Jeong Seon",
+   "born": 1676,
+   "approx": false,
+   "years": "1676–1759",
+   "nat": {
+    "fr": "Coréen",
+    "en": "Korean"
+   },
+   "mov": {
+    "fr": "Paysage Joseon",
+    "en": "Joseon landscape"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 92,
+   "fr": "Kim Hong-do",
+   "en": "Kim Hong-do",
+   "born": 1745,
+   "approx": false,
+   "years": "1745–v. 1806",
+   "nat": {
+    "fr": "Coréen",
+    "en": "Korean"
+   },
+   "mov": {
+    "fr": "Peinture de genre Joseon",
+    "en": "Joseon genre painting"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 93,
+   "fr": "Ogata Kōrin",
+   "en": "Ogata Kōrin",
+   "born": 1658,
+   "approx": false,
+   "years": "1658–1716",
+   "nat": {
+    "fr": "Japonais",
+    "en": "Japanese"
+   },
+   "mov": {
+    "fr": "École Rinpa",
+    "en": "Rinpa school"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 94,
+   "fr": "Fan Kuan",
+   "en": "Fan Kuan",
+   "born": 960,
+   "approx": true,
+   "years": "v. 960–1030",
+   "nat": {
+    "fr": "Chinois",
+    "en": "Chinese"
+   },
+   "mov": {
+    "fr": "Paysage Song",
+    "en": "Song landscape"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 96,
+   "fr": "Itō Jakuchū",
+   "en": "Itō Jakuchū",
+   "born": 1716,
+   "approx": false,
+   "years": "1716–1800",
+   "nat": {
+    "fr": "Japonais",
+    "en": "Japanese"
+   },
+   "mov": {
+    "fr": "Peinture d'Edo",
+    "en": "Edo painting"
+   },
+   "kind": "any"
+  },
+  {
+   "rank": 98,
+   "fr": "Amrita Sher-Gil",
+   "en": "Amrita Sher-Gil",
+   "born": 1913,
+   "approx": false,
+   "years": "1913–1941",
+   "nat": {
+    "fr": "Indienne",
+    "en": "Indian"
+   },
+   "mov": {
+    "fr": "Modernisme indien",
+    "en": "Indian modernism"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 99,
+   "fr": "Hilma af Klint",
+   "en": "Hilma af Klint",
+   "born": 1862,
+   "approx": false,
+   "years": "1862–1944",
+   "nat": {
+    "fr": "Suédoise",
+    "en": "Swedish"
+   },
+   "mov": {
+    "fr": "Abstraction",
+    "en": "Abstract art"
+   },
+   "kind": "painting"
+  },
+  {
+   "rank": 100,
+   "fr": "Raja Ravi Varma",
+   "en": "Raja Ravi Varma",
+   "born": 1848,
+   "approx": false,
+   "years": "1848–1906",
+   "nat": {
+    "fr": "Indien",
+    "en": "Indian"
+   },
+   "mov": {
+    "fr": "Académisme",
+    "en": "Academic art"
+   },
+   "kind": "painting"
+  }
+ ]
+}

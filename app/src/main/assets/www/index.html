@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Puzzle Art</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- Accueil -->
+  <section id="home" class="screen active">
+    <div class="home-inner">
+      <div class="logo" aria-hidden="true">
+        <span style="background:#e4572e"></span><span style="background:#f3a712"></span><span style="background:#29335c"></span>
+        <span style="background:#29335c"></span><span style="background:#669bbc"></span><span style="background:#e4572e"></span>
+        <span style="background:#f3a712"></span><span style="background:#669bbc"></span><span style="background:#a8c686"></span>
+      </div>
+      <h1>Puzzle Art</h1>
+      <p class="tagline" data-i18n="tagline"></p>
+      <button id="btnPlay" class="big-btn" data-i18n="play"></button>
+      <p class="home-stats" id="homeStats"></p>
+      <div class="home-opts">
+        <button id="btnLang" class="pill"></button>
+        <button id="btnSound" class="pill"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liste des peintres -->
+  <section id="artists" class="screen">
+    <header class="bar">
+      <button class="back" data-back aria-label="Retour">‹</button>
+      <h2 data-i18n="painters"></h2>
+      <span class="bar-right" id="artistsCount"></span>
+    </header>
+    <div class="scroll">
+      <p class="hint" id="unlockHint"></p>
+      <div class="grid" id="artistGrid"></div>
+    </div>
+  </section>
+
+  <!-- Un peintre -->
+  <section id="artist" class="screen">
+    <header class="bar">
+      <button class="back" data-back aria-label="Retour">‹</button>
+      <h2 id="artistName"></h2>
+      <span class="bar-right" id="artistCount"></span>
+    </header>
+    <div class="scroll">
+      <div class="bio">
+        <p class="bio-meta" id="artistMeta"></p>
+        <p class="bio-text" id="artistBio"></p>
+      </div>
+      <div class="grid works" id="workGrid"></div>
+    </div>
+  </section>
+
+  <!-- Jeu -->
+  <section id="game" class="screen">
+    <header class="bar game-bar">
+      <button class="back" data-back aria-label="Retour">‹</button>
+      <h2 id="gameTitle"></h2>
+      <span class="bar-right" id="gameCount"></span>
+    </header>
+    <canvas id="board"></canvas>
+    <div id="win" class="win hidden">
+      <div class="win-card">
+        <h3 data-i18n="bravo"></h3>
+        <p class="win-title" id="winTitle"></p>
+        <p class="win-meta" id="winMeta"></p>
+        <p class="win-text" id="winText"></p>
+        <div class="win-btns">
+          <button class="pill" id="btnWinBack" data-i18n="back"></button>
+          <button class="big-btn small" id="btnWinNext" data-i18n="next"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Choix de la difficulté -->
+  <div id="levelModal" class="modal hidden">
+    <div class="modal-card">
+      <img id="levelImg" alt="">
+      <p class="modal-title" id="levelTitle"></p>
+      <p class="modal-sub" data-i18n="chooseLevel"></p>
+      <div class="levels">
+        <button class="level" data-level="easy"><b data-i18n="easy"></b><small>~20 <span data-i18n="pieces"></span></small></button>
+        <button class="level" data-level="medium"><b data-i18n="medium"></b><small>~30 <span data-i18n="pieces"></span></small></button>
+        <button class="level" data-level="hard"><b data-i18n="hard"></b><small>~40 <span data-i18n="pieces"></span></small></button>
+      </div>
+      <button class="pill close" id="levelClose" data-i18n="cancel"></button>
+    </div>
+  </div>
+
+  <div id="toasts"></div>
+</div>
+<script src="catalog.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
