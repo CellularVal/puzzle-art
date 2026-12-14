@@ -1,0 +1,69 @@
+name: build-apk
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+
+      - name: Restore image cache
+        uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: art-${{ github.run_id }}
+          restore-keys: art-
+
+      - name: Fetch artworks
+        run: |
+          mkdir -p out
+          python tools/fetch_art.py --config tools/artists.json --www app/src/main/assets/www --cache cache --report out 2>&1 | tee out/fetch.log
+
+      - name: Save image cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: cache
+          key: art-${{ github.run_id }}
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+
+      - name: Build APK
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon --stacktrace 2>&1 | tee out/gradle.log
+
+      - name: Collect APK
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk out/PuzzleArt.apk
+          ls -l out/PuzzleArt.apk
+          if [ $(stat -c %s out/PuzzleArt.apk) -gt 95000000 ]; then
+            (cd out && split -b 90M -d PuzzleArt.apk PuzzleArt.apk.part && rm PuzzleArt.apk)
+          fi
+
+      - name: Publish results to the output branch
+        if: always()
+        run: |
+          mkdir -p out
+          echo "status=${{ job.status }} run=${{ github.run_number }} sha=${{ github.sha }}" > out/status.txt
+          cd out && git init -q -b output && git add -A && git -c user.name=build -c user.email=build@local commit -qm "build ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" output
