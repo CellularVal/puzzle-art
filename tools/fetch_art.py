@@ -21,12 +21,31 @@ def log(*a):
     print(*a, flush=True)
 
 
-def get(url, params=None, kind='json', tries=7):
+API_CACHE = None
+
+
+def get(url, params=None, kind='json', tries=4):
+    ck = None
+    if kind == 'json' and API_CACHE:
+        ck = os.path.join(API_CACHE, hashlib.sha1((url + json.dumps(params, sort_keys=True)).encode()).hexdigest() + '.json')
+        if os.path.exists(ck):
+            try:
+                return json.load(open(ck, encoding='utf-8'))
+            except Exception:
+                pass
+    res = _get(url, params, kind, tries)
+    if ck:
+        with open(ck, 'w', encoding='utf-8') as f:
+            json.dump(res, f)
+    return res
+
+
+def _get(url, params=None, kind='json', tries=4):
     for i in range(tries):
         try:
-            r = S.get(url, params=params, timeout=60)
+            r = S.get(url, params=params, timeout=45)
             if r.status_code in (429, 500, 502, 503, 504):
-                wait = int(r.headers.get('Retry-After', 0) or 0) or min(60, 2 ** i * 2)
+                wait = int(r.headers.get('Retry-After', 0) or 0) or min(20, 2 ** i * 2)
                 log(f'   … {r.status_code}, pause {wait}s')
                 time.sleep(wait)
                 continue
@@ -84,9 +103,9 @@ def resolve_artist(a):
 
 def find_works(qid, kind, exclude_nudes):
     if kind == 'painting':
-        type_clause = '?item wdt:P31/wdt:P279* wd:Q3305213 .'
+        type_clause = '?item wdt:P31 wd:Q3305213 .'
     else:
-        type_clause = 'FILTER NOT EXISTS { ?item wdt:P31/wdt:P279* wd:Q860861 }'
+        type_clause = 'FILTER NOT EXISTS { ?item wdt:P31 wd:Q860861 }'
     nude = ('FILTER NOT EXISTS { ?item wdt:P136 wd:Q40446 } FILTER NOT EXISTS { ?item wdt:P180 wd:Q40446 }'
             if exclude_nudes else '')
     q = f'''SELECT ?item ?image ?sl ?inc ?lfr ?len ?frt ?ent WHERE {{
@@ -208,6 +227,9 @@ def main():
     args = ap.parse_args()
     cfg = json.load(open(args.config, encoding='utf-8'))
     os.makedirs(args.cache, exist_ok=True)
+    global API_CACHE
+    API_CACHE = os.path.join(args.cache, 'api')
+    os.makedirs(API_CACHE, exist_ok=True)
     os.makedirs(args.report, exist_ok=True)
     art_dir = os.path.join(args.www, 'art')
     os.makedirs(art_dir, exist_ok=True)
@@ -215,7 +237,7 @@ def main():
     catalog, report = [], []
     artists = cfg['artists'][:args.only] if args.only else cfg['artists']
     for n, a in enumerate(artists, 1):
-        log(f'[{n}/{len(artists)}] {a["fr"]}')
+        log(f'[{n}/{len(artists)}] {a["fr"]}  ({time.strftime("%H:%M:%S")})')
         rep = {'rank': a['rank'], 'name': a['fr'], 'qid': None, 'with_image': 0, 'count_2k': 0, 'selected': 0, 'note': ''}
         report.append(rep)
         try:

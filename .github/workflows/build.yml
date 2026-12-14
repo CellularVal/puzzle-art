@@ -30,7 +30,17 @@ jobs:
       - name: Fetch artworks
         run: |
           mkdir -p out
-          python tools/fetch_art.py --config tools/artists.json --www app/src/main/assets/www --cache cache --report out --no-download 2>&1 | tee out/fetch.log
+          python -u tools/fetch_art.py --config tools/artists.json --www app/src/main/assets/www --cache cache --report out $FETCH_ARGS > out/fetch.log 2>&1 &
+          PID=$!
+          push_progress() {
+            rm -rf /tmp/p && mkdir /tmp/p && cp out/fetch.log /tmp/p/ && cd /tmp/p && git init -q -b progress && git add -A \
+              && git -c user.name=build -c user.email=build@local commit -qm progress \
+              && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" progress; cd "$GITHUB_WORKSPACE"
+          }
+          while kill -0 $PID 2>/dev/null; do sleep 60; push_progress || true; done
+          wait $PID
+        env:
+          FETCH_ARGS: --no-download
 
       - name: Save image cache
         if: always()
