@@ -1,0 +1,46 @@
+== Wikimedia, vignette 1920 px puis original, 1 s entre chaque ==
+Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jp (7479x11146, 92100 Ko)
+  thumb1920: 200 2324 Ko 0.1s {'retry-after': None, 'x-cache': 'cp1100 miss, cp1100 hit/18', 'content-type': 'image/jpeg', 'content-length': '2379957', 'server': 'envoy'}
+  original : 200 92100 Ko 3.2s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 pass', 'content-type': 'image/jpeg', 'content-length': '94310471', 'server': 'envoy'}
+Irises-Vincent_van_Gogh.jpg?utm_source=commons.wikimedia.org (11516x8801, 34550 Ko)
+  thumb1920: 200 1243 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 hit/1', 'content-type': 'image/jpeg', 'content-length': '1273307', 'server': 'envoy'}
+  original : 200 34550 Ko 1.2s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 pass', 'content-type': 'image/jpeg', 'content-length': '35379861', 'server': 'envoy'}
+Monet_-_Impression%2C_Sunrise.jpg?utm_source=commons.wikimed (5773x4478, 6939 Ko)
+  thumb1920: 200 785 Ko 0.1s {'retry-after': None, 'x-cache': 'cp1100 miss, cp1100 miss', 'content-type': 'image/jpeg', 'content-length': '804833', 'server': 'envoy'}
+  original : 200 6939 Ko 0.2s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 miss', 'content-type': 'image/jpeg', 'content-length': '7105965', 'server': 'envoy'}
+Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?utm_source= (44567x35291, 679878 Ko)
+  thumb1920: 422 0 Ko 0.2s {'retry-after': None, 'x-cache': 'cp1100 miss, cp1100 pass', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '51', 'server': 'TornadoServer/6.6.2'}
+    body: Original too large to thumbnail (JPEG over 512 MiB)
+  original : 200 679878 Ko 23.5s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 pass', 'content-type': 'image/jpeg', 'content-length': '696195208', 'server': 'envoy'}
+De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg?utm_sou (7695x5441, 4037 Ko)
+  thumb1920: 200 554 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 miss', 'content-type': 'image/jpeg', 'content-length': '567878', 'server': 'envoy'}
+  original : 200 4037 Ko 0.1s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 miss', 'content-type': 'image/jpeg', 'content-length': '4134265', 'server': 'envoy'}
+Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg?utm (7762x3718, 26825 Ko)
+  thumb1920: 200 861 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 hit/1', 'content-type': 'image/jpeg', 'content-length': '882646', 'server': 'envoy'}
+  original : 200 26825 Ko 0.9s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 pass', 'content-type': 'image/jpeg', 'content-length': '27469225', 'server': 'envoy'}
+Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_waln (3300x4856, 9553 Ko)
+  thumb1920: 200 1703 Ko 0.1s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 miss', 'content-type': 'image/jpeg', 'content-length': '1744413', 'server': 'envoy'}
+  original : 200 9553 Ko 0.3s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 pass', 'content-type': 'image/jpeg', 'content-length': '9783038', 'server': 'envoy'}
+Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?utm_s (6000x4520, 7565 Ko)
+  thumb1920: 200 554 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 hit/2', 'content-type': 'image/jpeg', 'content-length': '568116', 'server': 'envoy'}
+  original : 200 7565 Ko 0.3s {'retry-after': None, 'x-cache': 'cp1115 hit, cp1115 miss', 'content-type': 'image/jpeg', 'content-length': '7746672', 'server': 'envoy'}
+== Wikimedia, vignette 960 px ==
+  thumb960: 200 182 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 hit/4', 'content-type': 'image/jpeg', 'content-length': '186693', 'server': 'ATS/9.2.16'}
+  thumb960: 200 170 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 hit/1', 'content-type': 'image/jpeg', 'content-length': '174461', 'server': 'envoy'}
+  thumb960: 200 273 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 miss, cp1100 miss', 'content-type': 'image/jpeg', 'content-length': '279893', 'server': 'envoy'}
+  thumb960: 200 398 Ko 0.0s {'retry-after': None, 'x-cache': 'cp1100 hit, cp1100 hit/9', 'content-type': 'image/jpeg', 'content-length': '407866', 'server': 'envoy'}
+== Special:FilePath ==
+  filepath: 200 2324 Ko 0.2s {'retry-after': None, 'x-cache': 'cp1100 miss, cp1100 hit/19', 'content-type': 'image/jpeg', 'content-length': '2379957', 'server': 'envoy'}
+== Art Institute of Chicago ==
+  Water Lilies
+  aic1686: 403 5 Ko 0.2s {'retry-after': None, 'x-cache': None, 'content-type': 'text/html; charset=UTF-8', 'content-length': None, 'server': 'cloudflare'}
+    body: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scal
+  Arrival of the Normandy Train, Gare Saint-Lazare
+  aic1686: 403 5 Ko 0.0s {'retry-after': None, 'x-cache': None, 'content-type': 'text/html; charset=UTF-8', 'content-length': None, 'server': 'cloudflare'}
+    body: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scal
+  Stacks of Wheat (End of Summer)
+  aic1686: 403 5 Ko 0.0s {'retry-after': None, 'x-cache': None, 'content-type': 'text/html; charset=UTF-8', 'content-length': None, 'server': 'cloudflare'}
+    body: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scal
+== Metropolitan Museum ==
+  Wheat Field with Cypresses
+  met: 200 8096 Ko 0.2s {'retry-after': None, 'x-cache': None, 'content-type': 'image/jpeg', 'content-length': '8291194', 'server': None}
