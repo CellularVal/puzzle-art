@@ -1,0 +1,18 @@
+name: diag
+on:
+  push:
+    branches: [main]
+    paths: ['tools/diag.py', '.github/workflows/diag.yml']
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: mkdir -p /tmp/d && python -u tools/diag.py 2>&1 | tee /tmp/d/diag.txt
+      - if: always()
+        run: |
+          cd /tmp/d && git init -q -b diag && git add -A && git -c user.name=b -c user.email=b@l commit -qm diag
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" diag

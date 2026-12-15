@@ -2,6 +2,7 @@ name: build-apk
 on:
   push:
     branches: [main]
+    paths-ignore: ['tools/diag.py', '.github/workflows/diag.yml']
   workflow_dispatch:
 permissions:
   contents: write
