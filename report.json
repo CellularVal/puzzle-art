@@ -1,0 +1,731 @@
+[
+ {
+  "rank": 1,
+  "name": "Léonard de Vinci",
+  "qid": "Q762",
+  "with_image": 39,
+  "count_2k": 23,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 2,
+  "name": "Vincent van Gogh",
+  "qid": "Q5582",
+  "with_image": 882,
+  "count_2k": 708,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 4,
+  "name": "Michel-Ange",
+  "qid": "Q5592",
+  "with_image": 37,
+  "count_2k": 9,
+  "selected": 9,
+  "note": ""
+ },
+ {
+  "rank": 5,
+  "name": "Rembrandt",
+  "qid": "Q5598",
+  "with_image": 698,
+  "count_2k": 358,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 6,
+  "name": "Claude Monet",
+  "qid": "Q296",
+  "with_image": 1264,
+  "count_2k": 636,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 7,
+  "name": "Raphaël",
+  "qid": "Q5597",
+  "with_image": 228,
+  "count_2k": 106,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 8,
+  "name": "Johannes Vermeer",
+  "qid": "Q41264",
+  "with_image": 36,
+  "count_2k": 33,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 10,
+  "name": "Frida Kahlo",
+  "qid": "Q5588",
+  "with_image": 2,
+  "count_2k": 0,
+  "selected": 0,
+  "note": "aucune œuvre en 2K disponible"
+ },
+ {
+  "rank": 11,
+  "name": "Le Caravage",
+  "qid": "Q42207",
+  "with_image": 100,
+  "count_2k": 70,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 12,
+  "name": "Sandro Botticelli",
+  "qid": "Q5669",
+  "with_image": 173,
+  "count_2k": 106,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 13,
+  "name": "Gustav Klimt",
+  "qid": "Q34661",
+  "with_image": 150,
+  "count_2k": 106,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 14,
+  "name": "Henri Matisse",
+  "qid": "Q5589",
+  "with_image": 437,
+  "count_2k": 143,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 15,
+  "name": "Paul Cézanne",
+  "qid": "Q35548",
+  "with_image": 682,
+  "count_2k": 430,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 16,
+  "name": "Edvard Munch",
+  "qid": "Q41406",
+  "with_image": 1646,
+  "count_2k": 916,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 17,
+  "name": "Pierre-Auguste Renoir",
+  "qid": "Q39931",
+  "with_image": 2220,
+  "count_2k": 1130,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 18,
+  "name": "Francisco de Goya",
+  "qid": "Q5432",
+  "with_image": 520,
+  "count_2k": 235,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 19,
+  "name": "Diego Velázquez",
+  "qid": "Q297",
+  "with_image": 178,
+  "count_2k": 97,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 20,
+  "name": "Katsushika Hokusai",
+  "qid": "Q5586",
+  "with_image": 338,
+  "count_2k": 245,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 21,
+  "name": "Wassily Kandinsky",
+  "qid": "Q61064",
+  "with_image": 441,
+  "count_2k": 260,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 22,
+  "name": "Edgar Degas",
+  "qid": "Q46373",
+  "with_image": 356,
+  "count_2k": 222,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 23,
+  "name": "Paul Gauguin",
+  "qid": "Q37693",
+  "with_image": 485,
+  "count_2k": 264,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 24,
+  "name": "Jan van Eyck",
+  "qid": "Q102272",
+  "with_image": 50,
+  "count_2k": 39,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 25,
+  "name": "Titien",
+  "qid": "Q47551",
+  "with_image": 375,
+  "count_2k": 234,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 29,
+  "name": "Albrecht Dürer",
+  "qid": "Q5580",
+  "with_image": 131,
+  "count_2k": 87,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 30,
+  "name": "Pieter Bruegel l'Ancien",
+  "qid": "Q43270",
+  "with_image": 50,
+  "count_2k": 40,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 31,
+  "name": "Jérôme Bosch",
+  "qid": "Q130531",
+  "with_image": 89,
+  "count_2k": 51,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 32,
+  "name": "Georges Seurat",
+  "qid": "Q34013",
+  "with_image": 146,
+  "count_2k": 81,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 33,
+  "name": "Édouard Manet",
+  "qid": "Q40599",
+  "with_image": 364,
+  "count_2k": 209,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 34,
+  "name": "Piet Mondrian",
+  "qid": "Q151803",
+  "with_image": 570,
+  "count_2k": 70,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 36,
+  "name": "Pierre Paul Rubens",
+  "qid": "Q5599",
+  "with_image": 1566,
+  "count_2k": 658,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 37,
+  "name": "William Turner",
+  "qid": "Q159758",
+  "with_image": 540,
+  "count_2k": 163,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 38,
+  "name": "Eugène Delacroix",
+  "qid": "Q33477",
+  "with_image": 420,
+  "count_2k": 208,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 41,
+  "name": "Caspar David Friedrich",
+  "qid": "Q104884",
+  "with_image": 184,
+  "count_2k": 119,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 42,
+  "name": "Paul Klee",
+  "qid": "Q44007",
+  "with_image": 446,
+  "count_2k": 340,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 43,
+  "name": "Amedeo Modigliani",
+  "qid": "Q120993",
+  "with_image": 497,
+  "count_2k": 164,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 44,
+  "name": "Egon Schiele",
+  "qid": "Q44032",
+  "with_image": 79,
+  "count_2k": 64,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 45,
+  "name": "Henri de Toulouse-Lautrec",
+  "qid": "Q82445",
+  "with_image": 226,
+  "count_2k": 162,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 46,
+  "name": "Giotto",
+  "qid": "Q7814",
+  "with_image": 50,
+  "count_2k": 23,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 49,
+  "name": "John Constable",
+  "qid": "Q159297",
+  "with_image": 529,
+  "count_2k": 147,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 51,
+  "name": "Le Greco",
+  "qid": "Q301",
+  "with_image": 509,
+  "count_2k": 222,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 52,
+  "name": "Camille Pissarro",
+  "qid": "Q134741",
+  "with_image": 782,
+  "count_2k": 420,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 53,
+  "name": "Berthe Morisot",
+  "qid": "Q105320",
+  "with_image": 174,
+  "count_2k": 94,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 54,
+  "name": "Mary Cassatt",
+  "qid": "Q173223",
+  "with_image": 116,
+  "count_2k": 66,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 55,
+  "name": "Gustave Courbet",
+  "qid": "Q34618",
+  "with_image": 570,
+  "count_2k": 268,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 56,
+  "name": "Jean-Auguste-Dominique Ingres",
+  "qid": "Q23380",
+  "with_image": 205,
+  "count_2k": 104,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 57,
+  "name": "Jacques-Louis David",
+  "qid": "Q83155",
+  "with_image": 137,
+  "count_2k": 86,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 58,
+  "name": "Utagawa Hiroshige",
+  "qid": "Q200798",
+  "with_image": 368,
+  "count_2k": 180,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 59,
+  "name": "Alfred Sisley",
+  "qid": "Q175130",
+  "with_image": 818,
+  "count_2k": 278,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 60,
+  "name": "Gustave Caillebotte",
+  "qid": "Q295144",
+  "with_image": 241,
+  "count_2k": 95,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 61,
+  "name": "Henri Rousseau",
+  "qid": "Q156386",
+  "with_image": 133,
+  "count_2k": 77,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 65,
+  "name": "Kasimir Malevitch",
+  "qid": "Q130777",
+  "with_image": 147,
+  "count_2k": 43,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 66,
+  "name": "Hans Holbein le Jeune",
+  "qid": "Q48319",
+  "with_image": 149,
+  "count_2k": 64,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 67,
+  "name": "Le Tintoret",
+  "qid": "Q9319",
+  "with_image": 366,
+  "count_2k": 186,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 68,
+  "name": "Fra Angelico",
+  "qid": "Q5664",
+  "with_image": 183,
+  "count_2k": 96,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 69,
+  "name": "Piero della Francesca",
+  "qid": "Q5822",
+  "with_image": 32,
+  "count_2k": 14,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 70,
+  "name": "Andrea Mantegna",
+  "qid": "Q5681",
+  "with_image": 100,
+  "count_2k": 62,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 71,
+  "name": "Artemisia Gentileschi",
+  "qid": "Q212657",
+  "with_image": 121,
+  "count_2k": 50,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 72,
+  "name": "Nicolas Poussin",
+  "qid": "Q41554",
+  "with_image": 234,
+  "count_2k": 112,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 73,
+  "name": "Antoine Watteau",
+  "qid": "Q183221",
+  "with_image": 127,
+  "count_2k": 65,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 74,
+  "name": "Jean-Honoré Fragonard",
+  "qid": "Q127171",
+  "with_image": 182,
+  "count_2k": 103,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 75,
+  "name": "Thomas Gainsborough",
+  "qid": "Q192720",
+  "with_image": 576,
+  "count_2k": 169,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 76,
+  "name": "Canaletto",
+  "qid": "Q182664",
+  "with_image": 409,
+  "count_2k": 164,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 77,
+  "name": "Ilya Répine",
+  "qid": "Q172911",
+  "with_image": 269,
+  "count_2k": 101,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 78,
+  "name": "Ivan Aïvazovski",
+  "qid": "Q181568",
+  "with_image": 328,
+  "count_2k": 112,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 79,
+  "name": "Alfons Mucha",
+  "qid": "Q146691",
+  "with_image": 86,
+  "count_2k": 47,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 80,
+  "name": "John Singer Sargent",
+  "qid": "Q155626",
+  "with_image": 598,
+  "count_2k": 229,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 81,
+  "name": "James McNeill Whistler",
+  "qid": "Q203643",
+  "with_image": 344,
+  "count_2k": 227,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 82,
+  "name": "Dante Gabriel Rossetti",
+  "qid": "Q186748",
+  "with_image": 113,
+  "count_2k": 33,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 83,
+  "name": "John William Waterhouse",
+  "qid": "Q212754",
+  "with_image": 132,
+  "count_2k": 46,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 84,
+  "name": "Winslow Homer",
+  "qid": "Q344838",
+  "with_image": 238,
+  "count_2k": 182,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 85,
+  "name": "Joaquín Sorolla",
+  "qid": "Q351746",
+  "with_image": 337,
+  "count_2k": 134,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 87,
+  "name": "Kitagawa Utamaro",
+  "qid": "Q272045",
+  "with_image": 276,
+  "count_2k": 146,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 88,
+  "name": "Xu Beihong",
+  "qid": "Q714152",
+  "with_image": 7,
+  "count_2k": 4,
+  "selected": 4,
+  "note": ""
+ },
+ {
+  "rank": 90,
+  "name": "Jeong Seon",
+  "qid": "Q489785",
+  "with_image": 3,
+  "count_2k": 2,
+  "selected": 2,
+  "note": ""
+ },
+ {
+  "rank": 92,
+  "name": "Kim Hong-do",
+  "qid": "Q494712",
+  "with_image": 2,
+  "count_2k": 1,
+  "selected": 1,
+  "note": ""
+ },
+ {
+  "rank": 93,
+  "name": "Ogata Kōrin",
+  "qid": "Q952938",
+  "with_image": 27,
+  "count_2k": 22,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 94,
+  "name": "Fan Kuan",
+  "qid": "Q1278559",
+  "with_image": 6,
+  "count_2k": 2,
+  "selected": 2,
+  "note": ""
+ },
+ {
+  "rank": 96,
+  "name": "Itō Jakuchū",
+  "qid": "Q1240575",
+  "with_image": 63,
+  "count_2k": 43,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 98,
+  "name": "Amrita Sher-Gil",
+  "qid": "Q150312",
+  "with_image": 21,
+  "count_2k": 16,
+  "selected": 10,
+  "note": ""
+ },
+ {
+  "rank": 99,
+  "name": "Hilma af Klint",
+  "qid": "Q436267",
+  "with_image": 15,
+  "count_2k": 4,
+  "selected": 4,
+  "note": ""
+ },
+ {
+  "rank": 100,
+  "name": "Raja Ravi Varma",
+  "qid": "Q333453",
+  "with_image": 28,
+  "count_2k": 19,
+  "selected": 10,
+  "note": ""
+ }
+]
