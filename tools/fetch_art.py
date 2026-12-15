@@ -49,8 +49,11 @@ def _get(url, params=None, kind='json', tries=4):
                 log(f'   … {r.status_code}, pause {wait}s')
                 time.sleep(wait)
                 continue
-            r.raise_for_status()
+            if r.status_code >= 400:
+                raise requests.HTTPError(f'HTTP {r.status_code} {r.text[:120]!r}')
             return r.json() if kind == 'json' else r.content
+        except requests.HTTPError:
+            raise
         except requests.RequestException as e:
             if i == tries - 1:
                 raise
@@ -197,8 +200,16 @@ def download(ii, cache_dir, key):
         info = image_info([ii['_file']], width).get(ii['_file'])
         if info and info.get('thumburl'):
             url = info['thumburl']
-    time.sleep(0.5)
-    data = get(url, kind='bytes')
+    time.sleep(0.3)
+    try:
+        data = get(url, kind='bytes', tries=3)
+    except Exception as e:
+        # vignette refusée (ex. original trop grand pour être réduit) : on tente l'original s'il est raisonnable
+        if url != ii['url'] and ii.get('size', 0) < 150 * 1024 * 1024:
+            log('   vignette refusée, essai de l\'original :', e)
+            data = get(ii['url'], kind='bytes', tries=3)
+        else:
+            raise
     im = Image.open(io.BytesIO(data))
     im.load()
     if im.mode in ('RGBA', 'LA', 'P'):

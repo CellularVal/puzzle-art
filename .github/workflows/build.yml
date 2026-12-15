@@ -41,7 +41,7 @@ jobs:
           while kill -0 $PID 2>/dev/null; do sleep 60; push_progress || true; done
           wait $PID
         env:
-          FETCH_ARGS: --no-download
+          FETCH_ARGS: ''
 
       - name: Save image cache
         if: always()
